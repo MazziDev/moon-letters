@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #2f273d;
+  background-color: #f7f0e4;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Cormorant Garamond', serif;
+  background-color: #f5eddf;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.55) 1px, transparent 1px),
+    radial-gradient(rgba(255, 255, 255, 0.35) 1px, transparent 1px),
+    linear-gradient(135deg, rgba(217, 204, 237, 0.18), rgba(255, 255, 255, 0.4));
+  background-size: 22px 22px, 38px 38px, cover;
+  background-position: 0 0, 11px 11px, center;
+  color: #2f273d;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.paper-fiber-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none"%3E%3Cpath d="M0 0H240V240H0z" fill="rgba(255,255,255,0.02)"/%3E%3Ccircle cx="24" cy="24" r="1" fill="rgba(99,78,119,0.12)"/%3E%3Ccircle cx="192" cy="96" r="1.4" fill="rgba(99,78,119,0.09)"/%3E%3Ccircle cx="132" cy="210" r="1.2" fill="rgba(99,78,119,0.1)"/%3E%3Ccircle cx="84" cy="150" r="0.9" fill="rgba(99,78,119,0.1)"/%3E%3Ccircle cx="210" cy="204" r="0.8" fill="rgba(99,78,119,0.08)"/%3E%3C/svg%3E');
+  opacity: 0.8;
+}
+
+.moonlight-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  background: radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.45), transparent 60%),
+    radial-gradient(circle at 80% 70%, rgba(217, 204, 237, 0.35), transparent 55%);
+}
+
+::selection {
+  background: rgba(217, 204, 237, 0.45);
+  color: #1b1226;
+}
